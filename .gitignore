@@ -52,3 +52,5 @@ Thumbs.db
 # Kotlin cache
 .kotlin/
 
+!**/gradle/wrapper/gradle-wrapper.jar
+!**/maven-wrapper.jar
